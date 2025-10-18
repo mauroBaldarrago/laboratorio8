@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    color: rgb(255, 255, 230);
+    background-color: rgb(255, 191, 0);
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto auto;
+}
+a {
+    text-decoration: none;
+    color: bisque;
+}
+header, nav, aside, footer {
+    padding: 16px;
+    text-align: center;
+}
+header, footer {
+    background-color: darkgoldenrod;
+}
+nav {
+    background-color: chocolate;
+}
+main {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+}
+article {
+    flex: 3;
+    background-color: rgb(244, 219, 187);
+    color: orangered;
+    padding: 16px;
+    border: 10px solid;
+    border-color: rgb(141, 56, 6);
+    border-radius: 5px;
+    box-sizing: content-box;
+}
+aside {
+    flex: 1;
+    background-color: burlywood;
+    color: orangered;
+    padding: 16px;
+}

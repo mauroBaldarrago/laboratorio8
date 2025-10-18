@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Layout con Grid */
+.landing {
+    display: grid;
+    grid-template-rows: auto 70vh auto auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2c3e50;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 0 0 10px 10px;
+}
+
+.header nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero centrado con Flexbox */
+.hero {
+    background: rgb(111, 111, 230);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero-content button {
+    padding: 10px 20px;
+    border: none;
+    background: #f1c40f;
+    color: black;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.hero-content button:hover {
+    background: #e67e22;
+    color: white;
+}
+
+.main {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+    margin: 20px;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+.footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px 10px 0 0;
+    margin-top: 20px;
+}

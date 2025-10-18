@@ -1,0 +1,25 @@
+h1 {
+    color: brown;
+    font-family: sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: firebrick;
+}
+
+.box-container {
+    display: flex;
+    gap: 15px;
+    background-color: burlywood;
+    padding: 15px;
+}
+.box {
+    flex: 1;
+    background-color:saddlebrown;
+    color: blanchedalmond;
+    text-align: center;
+    padding: 20px;
+    border: 5px solid;
+    margin: 5px;
+}
